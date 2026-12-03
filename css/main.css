@@ -13,7 +13,6 @@ header {
 }
 
 header a {
-  display: flex;
   color: #fff;
   font-size: 2rem;
   padding: 0 2rem;
