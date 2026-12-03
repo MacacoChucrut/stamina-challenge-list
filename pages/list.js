@@ -28,7 +28,7 @@ export async function renderList(content, listName = "list") {
             card.className = "card";
 
             card.onclick = () => {
-                location.hash = `${listName}/level/${fileName}`;
+                location.hash = `#/${listName}/level/${fileName}`;
             };
 
             card.innerHTML = `
