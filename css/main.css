@@ -13,6 +13,7 @@ header {
 }
 
 header a {
+  display: flex;
   color: #fff;
   font-size: 2rem;
   padding: 0 2rem;
@@ -29,6 +30,5 @@ header a:not(:hover) {
 }
 
 .header-buttons {
-  display: flex;
   margin-left: auto;
 }
