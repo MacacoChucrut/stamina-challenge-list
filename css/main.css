@@ -24,6 +24,8 @@ header {
 header button {
   background: transparent;
   border: none;
+  color: #fff;
+  font-size: 2rem;
 }
 
 header button:hover {
