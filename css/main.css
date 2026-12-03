@@ -1,4 +1,12 @@
 header {
-  background: #202027;
-  border-bottom: solid 2px #77a;
+  background: #20202a;
+  border-bottom: solid 2px #66b;
+  display: flex;
+}
+
+.header-title {
+}
+
+.header-buttons {
+  display: flex;
 }
