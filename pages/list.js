@@ -1,6 +1,6 @@
 import { getThumbnailFromId, getLevelPoints } from "../utils.js";
 
-export async function renderList(content, listName = "demonlist") {
+export async function renderList(content, listName = "list") {
     content.innerHTML = `
     <div class="list-page">
         <div id="list"></div>
@@ -37,8 +37,8 @@ export async function renderList(content, listName = "demonlist") {
                 </a>
 
                 <div class="card-text">
-                    <h3>#${index + 1} - ${item.name}</h3>
-                    <h4>${item.publisher}</h4>
+                    <h1>#${index + 1} - ${item.name}</h1>
+                    <h2>${item.publisher}</h2>
                 </div>
             `;
 
@@ -51,6 +51,6 @@ export async function renderList(content, listName = "demonlist") {
         });
     } catch (error) {
         console.error(error);
-        list.innerHTML = `<p>Error loading ${listName}.</p>`;
+        list.innerHTML = `<p>error :saddog:</p>`;
     }
 }
