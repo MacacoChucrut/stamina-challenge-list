@@ -15,7 +15,7 @@ header a {
   padding: 0 2rem;
   font-weight: 600;
   text-decoration: none;
-  text-align: center;
+  align-items: center;
 }
 
 header a:hover {
@@ -27,5 +27,6 @@ header a:not(:hover) {
 }
 
 .header-buttons {
+  display: flex;
   margin-left: auto;
 }
