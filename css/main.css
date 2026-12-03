@@ -23,5 +23,7 @@ header {
 
 .header-buttons {
   display: flex;
-  margin-right: auto;
+  border: none;
+  background: transparent;
+  margin-left: auto;
 }
