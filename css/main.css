@@ -26,20 +26,18 @@ header {
   transition: .4s;
 }
 
-header button {
-  background: transparent;
-  border: none;
-  color: #fff;
+header a {
   font-size: 2rem;
   padding: 0 2rem;
   font-weight: 600;
+  text-decoration: none;
 }
 
-header button:hover {
+header a:hover {
   background: rgba(255,255,255,.2);
   transition: .1s;
 }
-header button:not(:hover) {
+header a:not(:hover) {
   transition: .4s;
 }
 
