@@ -1,7 +1,14 @@
+body {
+  background: #202027;
+}
+
 header {
-  background: #20202a;
-  border-bottom: solid 2px #66b;
+  background: #101017;
+  border-bottom: solid 2px #66c;
   display: flex;
+  top: 0;
+  left: 0;
+  position: sticky;
   color: #fff;
 }
 
