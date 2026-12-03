@@ -15,7 +15,7 @@ header {
 }
 
 .header-title {
-  padding: 2rem 0;
+  padding: 0 2rem;
 }
 
 .header-title:hover {
@@ -31,7 +31,7 @@ header button {
   border: none;
   color: #fff;
   font-size: 2rem;
-  padding: 1rem 0;
+  padding: 0 2rem;
 }
 
 header button:hover {
