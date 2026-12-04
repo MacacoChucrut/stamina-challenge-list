@@ -30,6 +30,11 @@ header {
   justify-content: space-around;
 }
 
+header img {
+  height: 56px;
+  border-radius: 12px;
+}
+
 header a {
   color: #fff;
   font-size: 1.5rem;
