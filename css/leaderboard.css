@@ -1,0 +1,70 @@
+.leaderboard-page {
+    margin: 0 auto;
+    width: 70%;
+    color: #fff;
+    display: flex;
+}
+
+.stats-players {
+    width: 50%;
+}
+
+.search-bar input {
+    border-radius: 1rem;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 1rem;
+    background: var(--transparent-bg);
+    border: 1px solid #334;
+    color: #fff;
+}
+
+#players-list {
+    max-height: 75vh;
+    border-radius: 1rem;
+    background: var(--transparent-bg);
+    border: 1px solid #334;
+    padding: 0;
+    overflow-y: auto;
+}
+
+.player-item {
+    margin: 8px 8px;
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 1rem;
+    cursor: pointer;
+}
+
+.player-item:hover, .player-item.active {
+    border-radius: 1rem;
+    background: var(--transparent-bg);
+    transition: 0.3s;
+}
+
+.player-item:not(:hover) {
+    transition: 0.3s;
+}
+
+.stats-content {
+    width: 100%;
+    border: 1px solid #334;
+    background: var(--transparent-bg);
+    border-radius: 1rem;
+    text-align: center;
+    margin: 0 1rem;
+    height: 100%;
+}
+
+.stats-top {
+    display: flex;
+    justify-content: space-around;
+}
+
+.stats-verified, .stats-completed {
+    border-radius: 1rem;
+    background: var(--transparent-bg);
+    width: 90%;
+    margin: 2rem auto;
+    padding: 1rem;
+}

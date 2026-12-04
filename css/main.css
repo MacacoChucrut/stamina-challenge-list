@@ -1,0 +1,53 @@
+:root {
+  --transparent-bg: rgba(160, 200, 250, 0.1);
+}
+
+body {
+  background: #101417;
+  font-family: sans-serif;
+  margin-top: 7rem;
+}
+
+body:before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.03;
+  background: var(--level-background, none);
+}
+
+header {
+  background: #070b10;
+  border-bottom: solid 1px #334;
+  display: flex;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  height: 4rem;
+  justify-content: space-around;
+}
+
+header a {
+  color: #fff;
+  font-size: 1.5rem;
+  padding: 0 2rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+header a:hover {
+  background: var(--transparent-bg);
+  transition: .1s;
+}
+header a:not(:hover) {
+  transition: .3s;
+}
+
+.header-buttons {
+  display: flex;
+}

@@ -1,0 +1,78 @@
+.level-page {
+    margin: 0 auto;
+    width: 50%;
+}
+
+.level-main {
+    background: var(--transparent-bg);
+    color: #fff;
+    border: 1px solid #445;
+    border-radius: 1rem;
+    padding: 1rem 0;
+    margin: 2rem 0;
+}
+
+.level-title {
+    text-align: center;
+}
+
+.level-title p {
+    color: #ddd;
+}
+
+.level-media iframe {
+    display: flex;
+    border-radius: 1rem;
+    margin: 2rem auto;
+    aspect-ratio: 16 / 9;
+    width: 70%;
+}
+
+.level-info {
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+}
+
+.level-records {
+    background: var(--transparent-bg);
+    color: #fff;
+    border: 1px solid #445;
+    border-radius: 1rem;
+    padding: 1rem 0;
+    margin-bottom: 6rem;
+}
+
+.level-records h2 {
+    text-align: center;
+}
+
+.level-records hr {
+    background: #445;
+    border: none;
+    height: 1px;
+    margin-bottom: 2rem;
+}
+
+.records-list a {
+    background: var(--transparent-bg);
+    display: flex;
+    text-decoration: none;
+    justify-content: center;
+    color: #fff;
+    border-radius: 1rem;
+    width: 90%;
+    padding: 1rem 0;
+    margin: 1rem auto;
+    font-size: 1.2rem;
+}
+
+.records-list a:hover {
+    text-decoration: underline;
+    background: var(--transparent-bg);
+    transition: 0.1s;
+}
+
+.records-list p {
+    text-align: center;
+}

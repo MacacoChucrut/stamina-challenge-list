@@ -1,0 +1,18 @@
+{
+    "name": "Vanished",
+    "publisher": "JustAnUnknown",
+    "creator": "JustAnUnknown",
+    "verifier": "Liknod",
+    "verification": "https://www.youtube.com/watch?v=WUQ4SFmWiJI",
+    "id": "135601627",
+    "records": [
+        {
+            "user": "macaca",
+            "link": "https://youtu.be/ffZPkQTkzs0"
+        },
+        {
+            "user": "JustAnUnknown",
+            "link": "https://youtu.be/gnm0GrzN16g"
+        }
+    ]
+}
