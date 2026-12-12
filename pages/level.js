@@ -76,6 +76,11 @@ export async function renderLevel(content, id) {
                             <p>${levelPoints}</p>
                         </div>
 
+                        <div class="level-method">
+                            <h3>Method</h3>
+                            <p>${levelMethod}</p>
+                        </div>
+
                     </div>
 
                 </div>
